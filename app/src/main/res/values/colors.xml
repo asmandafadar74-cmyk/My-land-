@@ -1,0 +1,8 @@
+<resources>
+    <color name="obsidian_bg">#FF07050D</color>
+    <color name="obsidian_surface">#FF120E1E</color>
+    <color name="icon_bg">#FF120A24</color>
+    <color name="electric_violet">#FF8B5CF6</color>
+    <color name="neon_magenta">#FFC026D3</color>
+    <color name="pure_light">#FFF6F4FA</color>
+</resources>

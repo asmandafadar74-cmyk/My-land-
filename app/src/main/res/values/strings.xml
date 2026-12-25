@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">InstaOne</string>
+    <string name="app_full_name">InstaOne Downloader</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Auth & OAuth -->
+    <string name="auth_connect_cta">Connect with Instagram</string>
+    <string name="auth_official_badge">Official Meta OAuth</string>
+    <string name="auth_hero_title">Your authorized media,\none tap away.</string>
+    <string name="auth_hero_subtitle">Secure Instagram Login via Custom Tabs. Zero passwords collected or stored.</string>
+    <string name="auth_sample_banner_title">Sample Creative Library</string>
+    <string name="auth_sample_banner_body">Showing bundled preview artwork so you can test one-click MediaStore downloads right away. Connect your Instagram account via official OAuth to load your own media.</string>
+    <string name="auth_setup_title">Official Meta OAuth Setup</string>
+    <string name="auth_setup_body">InstaOne uses official Instagram Login via Chrome Custom Tabs — never a password form or scraping WebView. To connect a live Instagram account, configure your Meta App ID in the AI Studio Secrets panel under INSTAGRAM_APP_ID and register the redirect URI instaone://oauth/callback.</string>
+    <string name="auth_logout">Log Out</string>
+    <string name="auth_disconnect">Disconnect Account</string>
+    <string name="auth_disconnect_title">Disconnect Instagram?</string>
+    <string name="auth_disconnect_body">This removes your securely stored access token and clears cached account media. Files already saved in InstaOne/Images and InstaOne/Videos remain in your Gallery.</string>
+    <string name="auth_connected_label">Connected Account</string>
+
+    <!-- Feed & Media Actions -->
+    <string name="action_download">DOWNLOAD</string>
+    <string name="action_downloaded">SAVED</string>
+    <string name="action_open">OPEN</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open_gallery">Open in Gallery</string>
+    <string name="action_import_media">Import Own Media</string>
+    <string name="action_got_it">Got It</string>
+    <string name="action_confirm_delete">Delete File</string>
+    <string name="action_back">Back</string>
+    <string name="action_refresh">Refresh</string>
+
+    <!-- Statuses & Messages -->
+    <string name="status_not_downloadable">Not Downloadable</string>
+    <string name="status_restricted_reason">Protected or DRM-restricted media cannot be downloaded. Only owned or authorized items are eligible.</string>
+    <string name="status_already_saved">Already saved in your Gallery — duplicate download skipped.</string>
+    <string name="status_download_started">Download queued in background…</string>
+    <string name="status_download_complete">Saved to %1$s</string>
+    <string name="status_download_failed">Download failed: %1$s</string>
+    <string name="status_no_gallery_app">No gallery app found to open this file.</string>
+    <string name="status_file_deleted">File removed from Gallery and history.</string>
+    <string name="status_imported_ok">Added to your InstaOne library.</string>
+    <string name="status_logged_out">Signed out safely. Saved files remain in Gallery.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Media Downloads</string>
+    <string name="notif_channel_desc">Shows real-time progress and completion alerts for InstaOne downloads.</string>
+    <string name="notif_downloading_title">Downloading %1$s</string>
+    <string name="notif_completed_title">Download Complete</string>
+    <string name="notif_completed_body">Saved %1$s to %2$s</string>
+    <string name="notif_failed_title">Download Interrupted</string>
+
+    <!-- Filters & Empty States -->
+    <string name="filter_all">All</string>
+    <string name="filter_photos">Photos</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_reels">Reels</string>
+    <string name="filter_carousels">Carousels</string>
+    <string name="filter_saved">Saved</string>
+
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_body">Tap DOWNLOAD on any photo or video in Home or Explore to save it in original quality to InstaOne/Images or InstaOne/Videos.</string>
+    <string name="delete_dialog_title">Delete downloaded file?</string>
+    <string name="delete_dialog_body">This permanently removes the file from your device Gallery and your InstaOne download history.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_account">Account &amp; Auth</string>
+    <string name="settings_section_downloads">Download Preferences</string>
+    <string name="settings_section_storage">Storage Folders</string>
+    <string name="settings_section_security">Security &amp; Compliance</string>
+    <string name="settings_original_quality">Preserve Original Quality</string>
+    <string name="settings_original_quality_desc">Save full-resolution bytes without re-compression whenever available.</string>
+    <string name="settings_wifi_only">Wi-Fi Only Downloads</string>
+    <string name="settings_wifi_only_desc">Pause queued downloads until connected to an unmetered network.</string>
+    <string name="settings_prevent_duplicates">Prevent Duplicate Downloads</string>
+    <string name="settings_prevent_duplicates_desc">Skip re-downloading media that already exists in your Gallery.</string>
+    <string name="settings_notifications">Completion Notifications</string>
+    <string name="settings_notifications_desc">Alert when background downloads finish saving to MediaStore.</string>
+    <string name="settings_path_images">InstaOne/Images (Pictures)</string>
+    <string name="settings_path_videos">InstaOne/Videos (Movies)</string>
+    <string name="settings_security_pledge">Zero-Password Architecture</string>
+    <string name="settings_security_pledge_desc">Authentication opens Meta\'s official OAuth page in Custom Tabs. Tokens are encrypted with Android Keystore AES-256-GCM and excluded from cloud backups.</string>
+    <string name="settings_compliance_note">Copyright &amp; Platform Policy</string>
+    <string name="settings_compliance_note_desc">Only download photos and videos you own or have permission to save. Private accounts, DRM, and access controls are strictly respected.</string>
+</resources>
